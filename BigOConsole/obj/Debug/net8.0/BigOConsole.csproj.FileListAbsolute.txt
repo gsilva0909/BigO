@@ -1,0 +1,14 @@
+E:\Repositorios\Faculdade\BigO\BigOConsole\bin\Debug\net8.0\BigOConsole.exe
+E:\Repositorios\Faculdade\BigO\BigOConsole\bin\Debug\net8.0\BigOConsole.deps.json
+E:\Repositorios\Faculdade\BigO\BigOConsole\bin\Debug\net8.0\BigOConsole.runtimeconfig.json
+E:\Repositorios\Faculdade\BigO\BigOConsole\bin\Debug\net8.0\BigOConsole.dll
+E:\Repositorios\Faculdade\BigO\BigOConsole\bin\Debug\net8.0\BigOConsole.pdb
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.AssemblyInfoInputs.cache
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.AssemblyInfo.cs
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.csproj.CoreCompileInputs.cache
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.dll
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\refint\BigOConsole.dll
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.pdb
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\BigOConsole.genruntimeconfig.cache
+E:\Repositorios\Faculdade\BigO\BigOConsole\obj\Debug\net8.0\ref\BigOConsole.dll
